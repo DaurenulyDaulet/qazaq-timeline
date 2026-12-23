@@ -1,3 +1,5 @@
+[Открыть в браузере](https://daurenulydaulet.github.io/qazaq-timeline/) · [Весь курс](https://daurenulydaulet.github.io/dala-history/)
+
 # Первые годы независимости
 
 Казахстан · 1991–1995. Выбирайте самое раннее из оставшихся событий. Попробуйте пройти всю ленту без ошибок.
